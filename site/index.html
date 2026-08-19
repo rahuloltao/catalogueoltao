@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>OLTAO — Product Catalogue 2026</title>
+<meta name="description" content="OLTAO luxury ceiling, wall, hugger, bladeless, pedestal and socket fans — full 2026 product catalogue.">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<header class="site-header">
+  <div class="header-row">
+    <a href="#top" style="display:flex;align-items:center;">
+      <img src="images/logo.png" alt="OLTAO — Nothing Ordinary" class="logo" onerror="this.style.display='none'; this.nextElementSibling.style.display='block';">
+      <div class="logo-fallback" style="display:none;">OLTA<span>O</span></div>
+    </a>
+    <div class="search-box">
+      <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="7"/><path d="M21 21l-4.3-4.3"/></svg>
+      <input type="text" id="searchInput" placeholder="Search products by name or number…">
+    </div>
+  </div>
+  <nav class="cat-nav">
+    <div class="cat-nav-row" id="catNav"></div>
+  </nav>
+</header>
+
+<section class="hero" id="top">
+  <div class="hero-inner">
+    <div class="hero-eyebrow">Product Catalogue — 2026</div>
+    <h1>Nothing<br>Ordinary</h1>
+    <p>Designer BLDC ceiling, wall, hugger, bladeless, pedestal and socket fans — engineered quiet, finished like furniture. Browse the full 2026 range below.</p>
+    <div class="hero-cta">
+      <a href="#catalogue" class="btn solid">Browse Catalogue</a>
+      <a href="#about" class="btn">About Oltao</a>
+    </div>
+  </div>
+</section>
+
+<section class="section" id="about">
+  <div class="section-head">
+    <span class="section-num">01</span>
+    <h2 class="section-title">About Us</h2>
+    <div class="rule"></div>
+  </div>
+  <div class="about-grid">
+    <div>
+      <p class="lead">We design the best running, best-looking ceiling luxury fans around. And around and around.</p>
+      <p>At Oltao Luxury Fan, we think of ceiling fans the same way many people think of art. When you decorate your walls and choose the best materials in the world for flooring, why not give your ceiling the same consideration? It's the first thing you see when you open your eyes — a beautiful chandelier fan can brighten a room and become a statement piece that has every guest looking up in awe.</p>
+    </div>
+    <div>
+      <p>We believe that an exquisite concoction of technology and beauty brings about evolutionary innovation. A customer only truly embraces change through the enlightening experience of premium quality products that can walk the talk. We recognise that, and imbibe that value in everything we do — especially when crafting our range of luxury fans.</p>
+    </div>
+  </div>
+</section>
+
+<section class="section" id="features">
+  <div class="section-head">
+    <span class="section-num">02</span>
+    <h2 class="section-title">Features</h2>
+    <div class="rule"></div>
+  </div>
+  <div class="feat-grid">
+    <div class="feat-item"><h3>BLDC Motor</h3><p>Whisper-quiet operation with no heat build-up, and up to 70–80% more energy-efficient than a traditional AC motor.</p></div>
+    <div class="feat-item"><h3>Summer &amp; Winter Mode</h3><p>Bi-directional rotation — anti-clockwise for a cooling summer breeze, clockwise for a cosy winter airflow.</p></div>
+    <div class="feat-item"><h3>Natural Wind Flow</h3><p>Random speed modes mimic a natural breeze for a softer, more soothing airflow.</p></div>
+    <div class="feat-item"><h3>Mobile App Control</h3><p>Wi-Fi enabled configuration for effortless control from your phone.</p></div>
+    <div class="feat-item"><h3>Remote Control</h3><p>Easy-to-use remote for seamless, everyday operation.</p></div>
+    <div class="feat-item"><h3>6-Speed Fan</h3><p>Six adjustable speed settings for airflow tuned to the moment.</p></div>
+    <div class="feat-item"><h3>Auto Off Timer</h3><p>Set-and-forget timer function on the remote for flexible scheduling.</p></div>
+    <div class="feat-item"><h3>3-Colour LED</h3><p>Warm, cool or natural light, toggled instantly from the remote.</p></div>
+    <div class="feat-item"><h3>Dimmable LED</h3><p>Adjustable brightness for lighting tuned to the room.</p></div>
+    <div class="feat-item"><h3>Retractable Blade</h3><p>Blades tuck away for a sleek silhouette when not spinning.</p></div>
+  </div>
+</section>
+
+<section class="section" id="catalogue" style="padding-top:20px;">
+  <div class="section-head">
+    <span class="section-num">03</span>
+    <h2 class="section-title">Catalogue</h2>
+    <div class="rule"></div>
+  </div>
+  <div class="results-count" id="resultsCount"></div>
+  <div class="grid" id="grid"></div>
+</section>
+
+<footer>
+  <div class="footer-grid">
+    <div class="footer-col">
+      <h4>Oltao</h4>
+      <p>Designer ceiling &amp; wall fans.<br>Nothing Ordinary.</p>
+    </div>
+    <div class="footer-col">
+      <h4>Contact</h4>
+      <p><a href="mailto:info@oltao.co">info@oltao.co</a><br>
+      <a href="tel:+917665122588">+91 76651 22588</a></p>
+    </div>
+    <div class="footer-col">
+      <h4>Address</h4>
+      <p>Plot no. 9, New Navratan Road,<br>Behind Radhe Krishna Supermarket,<br>Near Mewar Hospital, Bhuwana,<br>Udaipur 313001, Rajasthan, India</p>
+    </div>
+    <div class="footer-col">
+      <h4>Online</h4>
+      <p><a href="https://www.oltao.in" target="_blank" rel="noopener">www.oltao.in</a></p>
+    </div>
+  </div>
+  <div class="footer-bottom">© Oltao. Product Catalogue 2026. Specifications subject to change without notice.</div>
+</footer>
+
+<div class="modal-backdrop" id="modalBackdrop">
+  <div class="modal">
+    <button class="modal-close" id="modalCloseBtn">&times;</button>
+    <div id="modalBody" style="display:contents;"></div>
+  </div>
+</div>
+
+<script src="data.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
